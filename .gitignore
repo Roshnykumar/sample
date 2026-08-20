@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+config/ingest-points.yaml
+logs/
+.pytest_cache/
