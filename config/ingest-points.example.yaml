@@ -1,0 +1,23 @@
+# Ingest point registry
+# Copy to ingest-points.yaml and fill in real values from discovery.
+
+EC-REM690:
+  customer: Versant Media
+  namespace: automationx2b  # confirm via kubectl
+  sides:
+    X:
+      relay_pod: in-relay-faf6a057-1091-4106-85b4-a42a5114c05e-f4c7966b7-rx2h7
+      # Or use a label selector once you know it:
+      # relay_label: app=in-relay,side=x,ingest=EC-REM690
+    Y:
+      relay_pod: in-relay-f40b1ffb-4027-45b3-9c57-a9ecf55baa00-6556db7778-mpdqj
+  vip_source_id: EC-REM690-Y
+  endpoints:
+    - 100.123.49.150:5004
+    - 100.123.49.158:5004
+  interface_ips:
+    - 10.200.102.55
+    - 10.200.104.108
+  log_selector:
+    component: targon
+    # pod_pattern: TR07  # adjust after discovery

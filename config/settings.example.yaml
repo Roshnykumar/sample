@@ -1,0 +1,12 @@
+# Runtime settings (optional overrides)
+restart:
+  post_check_wait_seconds: 120
+  max_restart_attempts: 2
+
+diagnosis:
+  # Treat bitrate below this as "no signal" (Mbps)
+  bitrate_threshold_mbps: 0.1
+
+logs:
+  # How far back to search Targon/TR07 logs (minutes)
+  lookback_minutes: 60
